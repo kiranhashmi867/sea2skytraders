@@ -1,1 +1,1 @@
-deployment: {tasks: ["/bin/rsync -a --exclude=.git --exclude=.cpanel.yml --exclude=CNAME --exclude=*.py --exclude=*.md --exclude=i18n/ ./ /home/iqywhbox/public_html/"]}
+deployment: {tasks: ["/bin/rsync -rlt --exclude=.git --exclude=.cpanel.yml --exclude=CNAME --exclude=*.py --exclude=*.md --exclude=i18n/ ./ /home/iqywhbox/public_html/"]}
