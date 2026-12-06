@@ -3,4 +3,4 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^(.*)$ https://sea2skytraders.com/$1 [R=301,L]
 ErrorDocument 404 /404.html
-DirectoryIndex index.html
+DirectoryIndex index.html index.php
